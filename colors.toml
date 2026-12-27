@@ -1,0 +1,36 @@
+# hyper-ember: Hot orange and red over flat black. Generated from share/hyper-themes/palettes/hyper-ember.toml; do not edit.
+mode = "dark"
+
+accent = "#FF6A1A"
+selection = "#4D1D05"
+muted = "#84776E"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#1D1613"
+
+foreground = "#D9CBC1"
+dark_foreground = "#817269"
+light_foreground = "#EADDD3"
+bright_foreground = "#FFF4EC"
+
+red = "#FF3344"
+yellow = "#F0A81E"
+orange = "#FF7A29"
+green = "#5DBB4A"
+cyan = "#3FB8A8"
+blue = "#5B84F5"
+magenta = "#E0559A"
+brown = "#A8632B"
+
+bright_red = "#FF7A80"
+bright_yellow = "#FFD166"
+bright_green = "#96E67C"
+bright_cyan = "#7FE3D3"
+bright_blue = "#93B0FF"
+bright_magenta = "#FF8FC3"
+
+# Focused windows glow in the theme's two colours; unfocused ones stay dark grey.
+hyprland_active_border = "rgba(ff6a1aee) rgba(ff2e4dee) 45deg"
+hyprland_inactive_border = "rgba(333333aa)"

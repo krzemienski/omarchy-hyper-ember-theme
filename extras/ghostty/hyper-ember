@@ -1,0 +1,27 @@
+# Hyper Ember: Hot orange and red over flat black. Generated; do not edit.
+background = #000000
+foreground = #FFF4EC
+cursor-color = #FF6A1A
+cursor-text = #000000
+selection-background = #4D1D05
+selection-foreground = #FFF4EC
+
+palette = 0=#000000
+palette = 1=#FF3344
+palette = 2=#5DBB4A
+palette = 3=#F0A81E
+palette = 4=#5B84F5
+palette = 5=#E0559A
+palette = 6=#3FB8A8
+palette = 7=#D9CBC1
+palette = 8=#84776E
+palette = 9=#FF7A80
+palette = 10=#96E67C
+palette = 11=#FFD166
+palette = 12=#93B0FF
+palette = 13=#FF8FC3
+palette = 14=#7FE3D3
+palette = 15=#FFF4EC
+
+# The animated background; the installer puts the shader here.
+custom-shader = ~/.config/ghostty/shaders/hyper-ember.glsl
